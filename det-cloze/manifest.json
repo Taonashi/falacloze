@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "app": "det-cloze",
+  "language": "en-US",
+  "contextCount": 2100,
+  "audioClips": {},
+  "packs": [
+    {
+      "id": "pack_01",
+      "title": "Pack 01 · Seeds & Core B1-B2",
+      "file": "packs/pack_01.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_02",
+      "title": "Pack 02 · Gold Core Academic",
+      "file": "packs/pack_02.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_03",
+      "title": "Pack 03 · Gold Core Academic",
+      "file": "packs/pack_03.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_04",
+      "title": "Pack 04 · Gold Core Academic",
+      "file": "packs/pack_04.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_05",
+      "title": "Pack 05 · Gold Core Academic",
+      "file": "packs/pack_05.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_06",
+      "title": "Pack 06 · Gold Core Academic",
+      "file": "packs/pack_06.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_07",
+      "title": "Pack 07 · Gold Core Academic",
+      "file": "packs/pack_07.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_08",
+      "title": "Pack 08 · Core to B2 Bridge",
+      "file": "packs/pack_08.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_09",
+      "title": "Pack 09 · High-Frequency B2",
+      "file": "packs/pack_09.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_10",
+      "title": "Pack 10 · High-Frequency B2",
+      "file": "packs/pack_10.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_11",
+      "title": "Pack 11 · High-Frequency B2",
+      "file": "packs/pack_11.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_12",
+      "title": "Pack 12 · High-Frequency B2",
+      "file": "packs/pack_12.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_13",
+      "title": "Pack 13 · High-Frequency B2",
+      "file": "packs/pack_13.json",
+      "count": 50,
+      "contextCount": 150
+    },
+    {
+      "id": "pack_14",
+      "title": "Pack 14 · High-Frequency B2",
+      "file": "packs/pack_14.json",
+      "count": 50,
+      "contextCount": 150
+    }
+  ]
+}

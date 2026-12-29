@@ -1,0 +1,2106 @@
+{
+  "pack": "pack_10",
+  "title": "Pack 10 · High-Frequency B2",
+  "cards": [
+    {
+      "id": "det_0451",
+      "pack": "pack_10",
+      "lemma": "capacity",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "Server storage ",
+          "target": "capacity",
+          "sentence_after": " limits often hinder complex data analysis for large research databases.",
+          "prefix_len": 4,
+          "audio_text": "Server storage capacity limits often hinder complex data analysis for large research databases.",
+          "ru": "Ограничения ёмкости серверных хранилищ часто затрудняют сложный анализ данных в крупных научных базах.",
+          "target_ru": "ёмкости"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Lecture hall ",
+          "target": "capacity",
+          "sentence_after": " restrictions forced the department to offer multiple sections this semester.",
+          "prefix_len": 4,
+          "audio_text": "Lecture hall capacity restrictions forced the department to offer multiple sections this semester.",
+          "ru": "Ограничения вместимости лекционных аудиторий вынудили кафедру открыть несколько потоков в этом семестре.",
+          "target_ru": "вместимости"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "science",
+          "sentence_before": "The neural ",
+          "target": "capacity",
+          "sentence_after": " required for advanced cognitive tasks remains a subject of debate.",
+          "prefix_len": 4,
+          "audio_text": "The neural capacity required for advanced cognitive tasks remains a subject of debate.",
+          "ru": "Нейронный потенциал, необходимый для выполнения сложных когнитивных задач, остаётся предметом научных дискуссий.",
+          "target_ru": "потенциал"
+        }
+      ]
+    },
+    {
+      "id": "det_0452",
+      "pack": "pack_10",
+      "lemma": "industrial",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Rapid ",
+          "target": "industrial",
+          "sentence_after": " expansion in the 1840s drew thousands of rural families into northern factory towns.",
+          "prefix_len": 5,
+          "audio_text": "Rapid industrial expansion in the 1840s drew thousands of rural families into northern factory towns.",
+          "ru": "Стремительный промышленный рост в 1840-х годах привлёк тысячи сельских семей в северные фабричные города.",
+          "target_ru": "промышленный"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "environment",
+          "sentence_before": "Local ",
+          "target": "industrial",
+          "sentence_after": " runoff continues to threaten the biological health of nearby coastal wetlands.",
+          "prefix_len": 5,
+          "audio_text": "Local industrial runoff continues to threaten the biological health of nearby coastal wetlands.",
+          "ru": "Местные промышленные стоки продолжают угрожать биологическому состоянию близлежащих прибрежных водно-болотных угодий.",
+          "target_ru": "промышленные"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Global ",
+          "target": "industrial",
+          "sentence_after": " output fluctuates significantly based on raw material costs and consumer demand.",
+          "prefix_len": 5,
+          "audio_text": "Global industrial output fluctuates significantly based on raw material costs and consumer demand.",
+          "ru": "Мировой объём промышленного производства существенно колеблется в зависимости от стоимости сырья и потребительского спроса.",
+          "target_ru": "промышленного"
+        }
+      ]
+    },
+    {
+      "id": "det_0453",
+      "pack": "pack_10",
+      "lemma": "proposed",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Senate delegates voted down the ",
+          "target": "proposed",
+          "sentence_after": " cuts to evening library hours during Tuesday's meeting.",
+          "prefix_len": 4,
+          "audio_text": "Senate delegates voted down the proposed cuts to evening library hours during Tuesday's meeting.",
+          "ru": "Делегаты сената отклонили предложенные сокращения вечерних часов работы библиотеки на заседании во вторник.",
+          "target_ru": "предложенные"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Engineers reviewed the ",
+          "target": "proposed",
+          "sentence_after": " software architecture to identify potential security vulnerabilities before deployment.",
+          "prefix_len": 4,
+          "audio_text": "Engineers reviewed the proposed software architecture to identify potential security vulnerabilities before deployment.",
+          "ru": "Инженеры изучили предложенную архитектуру ПО, чтобы выявить потенциальные уязвимости безопасности до развёртывания.",
+          "target_ru": "предложенную"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "psychology",
+          "sentence_before": "Peer reviewers questioned the ",
+          "target": "proposed",
+          "sentence_after": " interview protocol for assessing workplace burnout among nurses.",
+          "prefix_len": 4,
+          "audio_text": "Peer reviewers questioned the proposed interview protocol for assessing workplace burnout among nurses.",
+          "ru": "Рецензенты поставили под сомнение предложенный протокол интервью для оценки профессионального выгорания среди медсестёр.",
+          "target_ru": "предложенный"
+        }
+      ]
+    },
+    {
+      "id": "det_0454",
+      "pack": "pack_10",
+      "lemma": "border",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Disputes over the national ",
+          "target": "border",
+          "sentence_after": " defined diplomatic relations throughout the entire colonial period.",
+          "prefix_len": 3,
+          "audio_text": "Disputes over the national border defined diplomatic relations throughout the entire colonial period.",
+          "ru": "Споры вокруг государственной границы определяли дипломатические отношения на протяжении всего колониального периода.",
+          "target_ru": "границы"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "environment",
+          "sentence_before": "Fragile ecosystems often exist along the ",
+          "target": "border",
+          "sentence_after": " of urban zones and protected forests.",
+          "prefix_len": 3,
+          "audio_text": "Fragile ecosystems often exist along the border of urban zones and protected forests.",
+          "ru": "Хрупкие экосистемы часто формируются на границе городских зон и охраняемых лесов.",
+          "target_ru": "границе"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Customs officials increased inspections at every major ",
+          "target": "border",
+          "sentence_after": " crossing to verify trade compliance.",
+          "prefix_len": 3,
+          "audio_text": "Customs officials increased inspections at every major border crossing to verify trade compliance.",
+          "ru": "Таможенные службы усилили проверки на каждом крупном пограничном переходе для контроля соблюдения торговых правил.",
+          "target_ru": "пограничном"
+        }
+      ]
+    },
+    {
+      "id": "det_0455",
+      "pack": "pack_10",
+      "lemma": "ensure",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Controlled laboratory conditions ",
+          "target": "ensure",
+          "sentence_after": " that external variables do not contaminate the experimental results.",
+          "prefix_len": 3,
+          "audio_text": "Controlled laboratory conditions ensure that external variables do not contaminate the experimental results.",
+          "ru": "Контролируемые лабораторные условия гарантируют, что внешние факторы не исказят результаты эксперимента.",
+          "target_ru": "гарантируют"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Automated degree audits help undergraduates ",
+          "target": "ensure",
+          "sentence_after": " they fulfill every prerequisite before final registration.",
+          "prefix_len": 3,
+          "audio_text": "Automated degree audits help undergraduates ensure they fulfill every prerequisite before final registration.",
+          "ru": "Автоматизированные проверки учебного плана помогают студентам бакалавриата убедиться в выполнении всех предварительных требований перед окончательной регистрацией.",
+          "target_ru": "убедиться"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Encryption protocols ",
+          "target": "ensure",
+          "sentence_after": " data privacy remains intact during all remote network file transfers.",
+          "prefix_len": 3,
+          "audio_text": "Encryption protocols ensure data privacy remains intact during all remote network file transfers.",
+          "ru": "Протоколы шифрования обеспечивают сохранность конфиденциальности данных при любых удалённых передачах файлов по сети.",
+          "target_ru": "обеспечивают"
+        }
+      ]
+    },
+    {
+      "id": "det_0456",
+      "pack": "pack_10",
+      "lemma": "intended",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "Participants often misinterpreted the ",
+          "target": "intended",
+          "sentence_after": " meaning behind the complex survey questions provided online.",
+          "prefix_len": 4,
+          "audio_text": "Participants often misinterpreted the intended meaning behind the complex survey questions provided online.",
+          "ru": "Участники часто неверно истолковывали заложенный смысл сложных вопросов онлайн-опроса.",
+          "target_ru": "заложенный"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "The ",
+          "target": "intended",
+          "sentence_after": " audience for this elective course includes students from both biology departments.",
+          "prefix_len": 4,
+          "audio_text": "The intended audience for this elective course includes students from both biology departments.",
+          "ru": "Целевая аудитория этого курса по выбору включает студентов обеих биологических кафедр.",
+          "target_ru": "Целевая"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Quality testers confirmed that the ",
+          "target": "intended",
+          "sentence_after": " checkout feature runs smoothly on older smartphone models.",
+          "prefix_len": 4,
+          "audio_text": "Quality testers confirmed that the intended checkout feature runs smoothly on older smartphone models.",
+          "ru": "Тестировщики подтвердили, что предусмотренная функция оформления заказа стабильно работает на более старых моделях смартфонов.",
+          "target_ru": "предусмотренная"
+        }
+      ]
+    },
+    {
+      "id": "det_0457",
+      "pack": "pack_10",
+      "lemma": "profit",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Corporate ",
+          "target": "profit",
+          "sentence_after": " margins decreased after the sudden rise in global shipping fuel prices.",
+          "prefix_len": 3,
+          "audio_text": "Corporate profit margins decreased after the sudden rise in global shipping fuel prices.",
+          "ru": "Норма прибыли корпораций снизилась после резкого роста мировых цен на судовое топливо.",
+          "target_ru": "прибыли"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "University bookstores operate with a modest ",
+          "target": "profit",
+          "sentence_after": " to fund student scholarship assistance programs.",
+          "prefix_len": 3,
+          "audio_text": "University bookstores operate with a modest profit to fund student scholarship assistance programs.",
+          "ru": "Университетские книжные магазины работают с умеренной прибылью, направляя средства на программы стипендиальной поддержки студентов.",
+          "target_ru": "прибылью"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Early-stage startups frequently sacrifice short-term ",
+          "target": "profit",
+          "sentence_after": " to expand their subscriber base before competitors arrive.",
+          "prefix_len": 3,
+          "audio_text": "Early-stage startups frequently sacrifice short-term profit to expand their subscriber base before competitors arrive.",
+          "ru": "Стартапы на ранних стадиях нередко жертвуют краткосрочной прибылью, чтобы расширить базу подписчиков до прихода конкурентов.",
+          "target_ru": "прибылью"
+        }
+      ]
+    },
+    {
+      "id": "det_0458",
+      "pack": "pack_10",
+      "lemma": "domestic",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Strong ",
+          "target": "domestic",
+          "sentence_after": " demand for manufactured goods stabilized the national economy during recent downturns.",
+          "prefix_len": 4,
+          "audio_text": "Strong domestic demand for manufactured goods stabilized the national economy during recent downturns.",
+          "ru": "Устойчивый внутренний спрос на промышленные товары стабилизировал национальную экономику во время недавних спадов.",
+          "target_ru": "внутренний"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "history",
+          "sentence_before": "Political stability remained a priority for ",
+          "target": "domestic",
+          "sentence_after": " policy makers following the civil war.",
+          "prefix_len": 4,
+          "audio_text": "Political stability remained a priority for domestic policy makers following the civil war.",
+          "ru": "Политическая стабильность оставалась приоритетом для авторов внутренней политики после гражданской войны.",
+          "target_ru": "внутренней"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "science",
+          "sentence_before": "Zoologists compared the foraging habits of wild wolves with those of ",
+          "target": "domestic",
+          "sentence_after": " dogs.",
+          "prefix_len": 4,
+          "audio_text": "Zoologists compared the foraging habits of wild wolves with those of domestic dogs.",
+          "ru": "Зоологи сравнили пищевое поведение диких волков и домашних собак.",
+          "target_ru": "домашних"
+        }
+      ]
+    },
+    {
+      "id": "det_0459",
+      "pack": "pack_10",
+      "lemma": "launch",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "Engineers prepare to ",
+          "target": "launch",
+          "sentence_after": " the new satellite mission early next month from Florida.",
+          "prefix_len": 3,
+          "audio_text": "Engineers prepare to launch the new satellite mission early next month from Florida.",
+          "ru": "Инженеры готовятся запустить новую спутниковую миссию в начале следующего месяца из Флориды.",
+          "target_ru": "запустить"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "University leaders plan to ",
+          "target": "launch",
+          "sentence_after": " a comprehensive mental health initiative for all undergraduates.",
+          "prefix_len": 3,
+          "audio_text": "University leaders plan to launch a comprehensive mental health initiative for all undergraduates.",
+          "ru": "Руководство университета планирует запустить комплексную программу поддержки психического здоровья для всех студентов бакалавриата.",
+          "target_ru": "запустить"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Small businesses ",
+          "target": "launch",
+          "sentence_after": " marketing campaigns to attract local customers during the holiday season.",
+          "prefix_len": 3,
+          "audio_text": "Small businesses launch marketing campaigns to attract local customers during the holiday season.",
+          "ru": "Малые предприятия запускают маркетинговые кампании для привлечения местных покупателей в праздничный сезон.",
+          "target_ru": "запускают"
+        }
+      ]
+    },
+    {
+      "id": "det_0460",
+      "pack": "pack_10",
+      "lemma": "appeal",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "The universal ",
+          "target": "appeal",
+          "sentence_after": " of storytelling suggests deep connections within human cognitive processing patterns.",
+          "prefix_len": 3,
+          "audio_text": "The universal appeal of storytelling suggests deep connections within human cognitive processing patterns.",
+          "ru": "Универсальная привлекательность повествования указывает на глубокие связи в механизмах человеческого познания.",
+          "target_ru": "привлекательность"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Students filed a formal ",
+          "target": "appeal",
+          "sentence_after": " regarding their final grades with the department chair.",
+          "prefix_len": 3,
+          "audio_text": "Students filed a formal appeal regarding their final grades with the department chair.",
+          "ru": "Студенты подали официальную апелляцию по поводу итоговых оценок заведующему кафедрой.",
+          "target_ru": "апелляцию"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Luxury watchmakers preserve their market ",
+          "target": "appeal",
+          "sentence_after": " by limiting annual production and controlling retail distribution.",
+          "prefix_len": 3,
+          "audio_text": "Luxury watchmakers preserve their market appeal by limiting annual production and controlling retail distribution.",
+          "ru": "Производители люксовых часов сохраняют рыночную привлекательность, ограничивая годовой выпуск и контролируя розничные каналы сбыта.",
+          "target_ru": "привлекательность"
+        }
+      ]
+    },
+    {
+      "id": "det_0461",
+      "pack": "pack_10",
+      "lemma": "grant",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Faculty researchers often apply for a competitive federal ",
+          "target": "grant",
+          "sentence_after": " to fund their laboratories.",
+          "prefix_len": 2,
+          "audio_text": "Faculty researchers often apply for a competitive federal grant to fund their laboratories.",
+          "ru": "Преподаватели-исследователи часто подают заявки на конкурсный федеральный грант для финансирования своих лабораторий.",
+          "target_ru": "грант"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "New legislation will ",
+          "target": "grant",
+          "sentence_after": " tax incentives to small firms hiring local university graduates.",
+          "prefix_len": 2,
+          "audio_text": "New legislation will grant tax incentives to small firms hiring local university graduates.",
+          "ru": "Новое законодательство предоставит налоговые льготы малым фирмам, нанимающим выпускников местных университетов.",
+          "target_ru": "предоставит"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "science",
+          "sentence_before": "Successful investigators secure a research ",
+          "target": "grant",
+          "sentence_after": " after presenting rigorous data to the committee.",
+          "prefix_len": 2,
+          "audio_text": "Successful investigators secure a research grant after presenting rigorous data to the committee.",
+          "ru": "Успешные исследователи получают научный грант после представления комиссии строго обоснованных данных.",
+          "target_ru": "грант"
+        }
+      ]
+    },
+    {
+      "id": "det_0462",
+      "pack": "pack_10",
+      "lemma": "squad",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "The varsity debate ",
+          "target": "squad",
+          "sentence_after": " practiced every weekend to prepare for the regional tournament.",
+          "prefix_len": 2,
+          "audio_text": "The varsity debate squad practiced every weekend to prepare for the regional tournament.",
+          "ru": "Университетская команда по дебатам тренировалась каждые выходные, готовясь к региональному турниру.",
+          "target_ru": "команда"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "An incident response ",
+          "target": "squad",
+          "sentence_after": " investigates suspicious login spikes whenever servers undergo major updates.",
+          "prefix_len": 2,
+          "audio_text": "An incident response squad investigates suspicious login spikes whenever servers undergo major updates.",
+          "ru": "Группа реагирования на инциденты расследует подозрительные всплески входов в систему при каждом крупном обновлении серверов.",
+          "target_ru": "Группа"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Military records indicate a small ",
+          "target": "squad",
+          "sentence_after": " defended the bridge until reinforcements finally arrived.",
+          "prefix_len": 2,
+          "audio_text": "Military records indicate a small squad defended the bridge until reinforcements finally arrived.",
+          "ru": "Военные записи свидетельствуют, что небольшой отряд оборонял мост до тех пор, пока не подошло подкрепление.",
+          "target_ru": "отряд"
+        }
+      ]
+    },
+    {
+      "id": "det_0463",
+      "pack": "pack_10",
+      "lemma": "sector",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Private ",
+          "target": "sector",
+          "sentence_after": " investment drives job creation across emerging clean energy industries nationwide.",
+          "prefix_len": 3,
+          "audio_text": "Private sector investment drives job creation across emerging clean energy industries nationwide.",
+          "ru": "Инвестиции частного сектора стимулируют создание рабочих мест в развивающихся отраслях чистой энергетики по всей стране.",
+          "target_ru": "сектора"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "environment",
+          "sentence_before": "Agricultural ",
+          "target": "sector",
+          "sentence_after": " productivity fluctuates significantly depending on annual rainfall and soil nutrient levels.",
+          "prefix_len": 3,
+          "audio_text": "Agricultural sector productivity fluctuates significantly depending on annual rainfall and soil nutrient levels.",
+          "ru": "Производительность в сельскохозяйственном секторе значительно колеблется в зависимости от годового количества осадков и уровня питательных веществ в почве.",
+          "target_ru": "секторе"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Graduates from the public policy program frequently enter the nonprofit ",
+          "target": "sector",
+          "sentence_after": " after completing internships.",
+          "prefix_len": 3,
+          "audio_text": "Graduates from the public policy program frequently enter the nonprofit sector after completing internships.",
+          "ru": "Выпускники программы государственной политики часто приходят в некоммерческий сектор после прохождения стажировок.",
+          "target_ru": "сектор"
+        }
+      ]
+    },
+    {
+      "id": "det_0464",
+      "pack": "pack_10",
+      "lemma": "abuse",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "Clinical studies examine how childhood ",
+          "target": "abuse",
+          "sentence_after": " affects emotional regulation during early adolescent years.",
+          "prefix_len": 2,
+          "audio_text": "Clinical studies examine how childhood abuse affects emotional regulation during early adolescent years.",
+          "ru": "Клинические исследования изучают, как жестокое обращение в детстве влияет на эмоциональную регуляцию в раннем подростковом возрасте.",
+          "target_ru": "жестокое обращение"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Platform moderators deploy automated filters to flag potential ",
+          "target": "abuse",
+          "sentence_after": " of public application interfaces.",
+          "prefix_len": 2,
+          "audio_text": "Platform moderators deploy automated filters to flag potential abuse of public application interfaces.",
+          "ru": "Модераторы платформ внедряют автоматические фильтры для выявления возможных злоупотреблений публичными программными интерфейсами.",
+          "target_ru": "злоупотреблений"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "University policies strictly prohibit the ",
+          "target": "abuse",
+          "sentence_after": " of shared laboratory equipment by student researchers.",
+          "prefix_len": 2,
+          "audio_text": "University policies strictly prohibit the abuse of shared laboratory equipment by student researchers.",
+          "ru": "Правила университета строго запрещают нецелевое использование общего лабораторного оборудования студентами-исследователями.",
+          "target_ru": "нецелевое использование"
+        }
+      ]
+    },
+    {
+      "id": "det_0465",
+      "pack": "pack_10",
+      "lemma": "candidate",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Every qualified doctoral ",
+          "target": "candidate",
+          "sentence_after": " presents their original dissertation research before the faculty board.",
+          "prefix_len": 4,
+          "audio_text": "Every qualified doctoral candidate presents their original dissertation research before the faculty board.",
+          "ru": "Каждый допущенный соискатель докторской степени представляет своё оригинальное диссертационное исследование перед учёным советом факультета.",
+          "target_ru": "соискатель"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "history",
+          "sentence_before": "Reformist voters rallied behind a single parliamentary ",
+          "target": "candidate",
+          "sentence_after": " who pledged to abolish grain tariffs.",
+          "prefix_len": 4,
+          "audio_text": "Reformist voters rallied behind a single parliamentary candidate who pledged to abolish grain tariffs.",
+          "ru": "Избиратели-реформисты сплотились вокруг единого кандидата в парламент, пообещавшего отменить пошлины на зерно.",
+          "target_ru": "кандидата"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Each prospective job ",
+          "target": "candidate",
+          "sentence_after": " submits a professional portfolio highlighting their expertise in finance.",
+          "prefix_len": 4,
+          "audio_text": "Each prospective job candidate submits a professional portfolio highlighting their expertise in finance.",
+          "ru": "Каждый потенциальный кандидат на должность предоставляет профессиональное портфолио, отражающее его опыт в сфере финансов.",
+          "target_ru": "кандидат"
+        }
+      ]
+    },
+    {
+      "id": "det_0466",
+      "pack": "pack_10",
+      "lemma": "facilities",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Renovated athletic ",
+          "target": "facilities",
+          "sentence_after": " give undergraduates access to indoor running tracks and modern weight rooms.",
+          "prefix_len": 5,
+          "audio_text": "Renovated athletic facilities give undergraduates access to indoor running tracks and modern weight rooms.",
+          "ru": "Обновлённые спортивные комплексы открывают студентам доступ к крытым беговым дорожкам и современным тренажёрным залам.",
+          "target_ru": "комплексы"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Researchers utilize specialized laboratory ",
+          "target": "facilities",
+          "sentence_after": " to conduct complex experiments on synthetic polymer structures.",
+          "prefix_len": 5,
+          "audio_text": "Researchers utilize specialized laboratory facilities to conduct complex experiments on synthetic polymer structures.",
+          "ru": "Исследователи используют специализированные лабораторные комплексы для проведения сложных экспериментов со структурами синтетических полимеров.",
+          "target_ru": "комплексы"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Data center ",
+          "target": "facilities",
+          "sentence_after": " require constant cooling systems to maintain optimal server hardware performance.",
+          "prefix_len": 5,
+          "audio_text": "Data center facilities require constant cooling systems to maintain optimal server hardware performance.",
+          "ru": "Объекты центров обработки данных нуждаются в непрерывных системах охлаждения для поддержания оптимальной работы серверного оборудования.",
+          "target_ru": "Объекты"
+        }
+      ]
+    },
+    {
+      "id": "det_0467",
+      "pack": "pack_10",
+      "lemma": "liberal",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Philosophers promoted ",
+          "target": "liberal",
+          "sentence_after": " ideals during the Enlightenment to challenge established systems of power.",
+          "prefix_len": 3,
+          "audio_text": "Philosophers promoted liberal ideals during the Enlightenment to challenge established systems of power.",
+          "ru": "Философы эпохи Просвещения продвигали либеральные идеалы, бросая вызов устоявшимся системам власти.",
+          "target_ru": "либеральные"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Students pursuing a ",
+          "target": "liberal",
+          "sentence_after": " arts degree often develop strong analytical and communication skills.",
+          "prefix_len": 3,
+          "audio_text": "Students pursuing a liberal arts degree often develop strong analytical and communication skills.",
+          "ru": "Студенты, получающие степень в области гуманитарных наук, часто развивают сильные аналитические и коммуникативные навыки.",
+          "target_ru": "гуманитарных"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Economists debate whether ",
+          "target": "liberal",
+          "sentence_after": " trade policies actually benefit developing nations over long periods.",
+          "prefix_len": 3,
+          "audio_text": "Economists debate whether liberal trade policies actually benefit developing nations over long periods.",
+          "ru": "Экономисты спорят о том, действительно ли либеральная торговая политика приносит пользу развивающимся странам в долгосрочной перспективе.",
+          "target_ru": "либеральная"
+        }
+      ]
+    },
+    {
+      "id": "det_0468",
+      "pack": "pack_10",
+      "lemma": "payment",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Export banks verify every wire ",
+          "target": "payment",
+          "sentence_after": " before releasing shipping documents for overseas cargo.",
+          "prefix_len": 3,
+          "audio_text": "Export banks verify every wire payment before releasing shipping documents for overseas cargo.",
+          "ru": "Экспортные банки проверяют каждый банковский платёж перед выдачей отгрузочных документов на зарубежные грузы.",
+          "target_ru": "платёж"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Enrolled students can split their semester tuition ",
+          "target": "payment",
+          "sentence_after": " into three monthly installments without interest.",
+          "prefix_len": 3,
+          "audio_text": "Enrolled students can split their semester tuition payment into three monthly installments without interest.",
+          "ru": "Зачисленные студенты могут разбить оплату обучения за семестр на три ежемесячных взноса без процентов.",
+          "target_ru": "оплату"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Mobile ",
+          "target": "payment",
+          "sentence_after": " applications utilize encrypted networks to protect consumer banking information from theft.",
+          "prefix_len": 3,
+          "audio_text": "Mobile payment applications utilize encrypted networks to protect consumer banking information from theft.",
+          "ru": "Мобильные платёжные приложения используют зашифрованные сети для защиты банковских данных потребителей от кражи.",
+          "target_ru": "платёжные"
+        }
+      ]
+    },
+    {
+      "id": "det_0469",
+      "pack": "pack_10",
+      "lemma": "relatively",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Some desert plants remain ",
+          "target": "relatively",
+          "sentence_after": " dormant until they receive sufficient rainfall for germination.",
+          "prefix_len": 5,
+          "audio_text": "Some desert plants remain relatively dormant until they receive sufficient rainfall for germination.",
+          "ru": "Некоторые пустынные растения остаются относительно неактивными до тех пор, пока не получат достаточно осадков для прорастания.",
+          "target_ru": "относительно"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Prices remained ",
+          "target": "relatively",
+          "sentence_after": " stable despite fluctuations in the global supply of raw materials.",
+          "prefix_len": 5,
+          "audio_text": "Prices remained relatively stable despite fluctuations in the global supply of raw materials.",
+          "ru": "Цены оставались относительно стабильными, несмотря на колебания мирового предложения сырья.",
+          "target_ru": "относительно"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "psychology",
+          "sentence_before": "Toddlers display ",
+          "target": "relatively",
+          "sentence_after": " advanced sharing behaviors when playing alongside familiar siblings at home.",
+          "prefix_len": 5,
+          "audio_text": "Toddlers display relatively advanced sharing behaviors when playing alongside familiar siblings at home.",
+          "ru": "Малыши демонстрируют относительно развитое умение делиться, когда играют дома рядом со знакомыми братьями и сёстрами.",
+          "target_ru": "относительно"
+        }
+      ]
+    },
+    {
+      "id": "det_0470",
+      "pack": "pack_10",
+      "lemma": "advance",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "Engineers hope each technological ",
+          "target": "advance",
+          "sentence_after": " will improve the speed of global data transmission.",
+          "prefix_len": 3,
+          "audio_text": "Engineers hope each technological advance will improve the speed of global data transmission.",
+          "ru": "Инженеры надеются, что каждый технологический прорыв повысит скорость глобальной передачи данных.",
+          "target_ru": "прорыв"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Medical researchers celebrate a significant ",
+          "target": "advance",
+          "sentence_after": " in treating rare genetic disorders through therapy.",
+          "prefix_len": 3,
+          "audio_text": "Medical researchers celebrate a significant advance in treating rare genetic disorders through therapy.",
+          "ru": "Исследователи в области медицины приветствуют значительное достижение в лечении редких генетических заболеваний с помощью терапии.",
+          "target_ru": "достижение"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Historical maps show the rapid military ",
+          "target": "advance",
+          "sentence_after": " across the northern plains during winter.",
+          "prefix_len": 3,
+          "audio_text": "Historical maps show the rapid military advance across the northern plains during winter.",
+          "ru": "Исторические карты показывают стремительное военное продвижение через северные равнины в зимний период.",
+          "target_ru": "продвижение"
+        }
+      ]
+    },
+    {
+      "id": "det_0471",
+      "pack": "pack_10",
+      "lemma": "equal",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Campus policy guarantees ",
+          "target": "equal",
+          "sentence_after": " access to shared auditoriums for every registered debate and theater club.",
+          "prefix_len": 2,
+          "audio_text": "Campus policy guarantees equal access to shared auditoriums for every registered debate and theater club.",
+          "ru": "Политика кампуса гарантирует равный доступ к общим аудиториям для каждого зарегистрированного клуба дебатов и театрального кружка.",
+          "target_ru": "равный"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Balanced chemical equations verify that both sides contain an ",
+          "target": "equal",
+          "sentence_after": " number of each atomic element.",
+          "prefix_len": 2,
+          "audio_text": "Balanced chemical equations verify that both sides contain an equal number of each atomic element.",
+          "ru": "Уравненные химические уравнения подтверждают, что обе стороны содержат равное число атомов каждого химического элемента.",
+          "target_ru": "равное"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Economists debated whether ",
+          "target": "equal",
+          "sentence_after": " tax rates across income brackets actually narrow the wealth gap.",
+          "prefix_len": 2,
+          "audio_text": "Economists debated whether equal tax rates across income brackets actually narrow the wealth gap.",
+          "ru": "Экономисты обсуждали, действительно ли равные налоговые ставки для всех уровней дохода сокращают имущественное неравенство.",
+          "target_ru": "равные"
+        }
+      ]
+    },
+    {
+      "id": "det_0472",
+      "pack": "pack_10",
+      "lemma": "finance",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Municipal governments often issue long-dated bonds to ",
+          "target": "finance",
+          "sentence_after": " public transit and bridge repairs.",
+          "prefix_len": 3,
+          "audio_text": "Municipal governments often issue long-dated bonds to finance public transit and bridge repairs.",
+          "ru": "Муниципальные власти часто выпускают долгосрочные облигации, чтобы финансировать общественный транспорт и ремонт мостов.",
+          "target_ru": "финансировать"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Undergraduate ",
+          "target": "finance",
+          "sentence_after": " majors complete a capstone seminar analyzing corporate mergers and capital markets.",
+          "prefix_len": 3,
+          "audio_text": "Undergraduate finance majors complete a capstone seminar analyzing corporate mergers and capital markets.",
+          "ru": "Студенты бакалавриата по специальности «финансы» проходят итоговый семинар, посвящённый анализу корпоративных слияний и рынков капитала.",
+          "target_ru": "финансы"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Advanced software helps ",
+          "target": "finance",
+          "sentence_after": " teams automate complex auditing processes for large private companies.",
+          "prefix_len": 3,
+          "audio_text": "Advanced software helps finance teams automate complex auditing processes for large private companies.",
+          "ru": "Современное ПО помогает финансовым отделам автоматизировать сложные процессы аудита в крупных частных компаниях.",
+          "target_ru": "финансовым"
+        }
+      ]
+    },
+    {
+      "id": "det_0473",
+      "pack": "pack_10",
+      "lemma": "confidence",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "Repeated mastery of manageable challenges steadily builds ",
+          "target": "confidence",
+          "sentence_after": " in anxious adolescents during behavioral therapy.",
+          "prefix_len": 5,
+          "audio_text": "Repeated mastery of manageable challenges steadily builds confidence in anxious adolescents during behavioral therapy.",
+          "ru": "Последовательное преодоление посильных трудностей постепенно формирует уверенность у тревожных подростков в ходе поведенческой терапии.",
+          "target_ru": "уверенность"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "The professor expressed ",
+          "target": "confidence",
+          "sentence_after": " that her students would master the advanced calculus curriculum.",
+          "prefix_len": 5,
+          "audio_text": "The professor expressed confidence that her students would master the advanced calculus curriculum.",
+          "ru": "Профессор выразила уверенность в том, что её студенты освоят углублённый курс математического анализа.",
+          "target_ru": "уверенность"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Diplomatic leaders gained ",
+          "target": "confidence",
+          "sentence_after": " after signing the historic treaty during the long summit.",
+          "prefix_len": 5,
+          "audio_text": "Diplomatic leaders gained confidence after signing the historic treaty during the long summit.",
+          "ru": "Дипломатические лидеры обрели уверенность после подписания исторического договора на продолжительном саммите.",
+          "target_ru": "уверенность"
+        }
+      ]
+    },
+    {
+      "id": "det_0474",
+      "pack": "pack_10",
+      "lemma": "fake",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "Machine learning models detect ",
+          "target": "fake",
+          "sentence_after": " digital images by analyzing subtle pixel color inconsistencies.",
+          "prefix_len": 2,
+          "audio_text": "Machine learning models detect fake digital images by analyzing subtle pixel color inconsistencies.",
+          "ru": "Модели машинного обучения выявляют поддельные цифровые изображения, анализируя едва заметные цветовые несоответствия пикселей.",
+          "target_ru": "поддельные"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "psychology",
+          "sentence_before": "Participants who ",
+          "target": "fake",
+          "sentence_after": " their emotional responses during experiments can invalidate the entire study.",
+          "prefix_len": 2,
+          "audio_text": "Participants who fake their emotional responses during experiments can invalidate the entire study.",
+          "ru": "Участники, которые имитируют эмоциональные реакции во время экспериментов, могут свести на нет результаты всего исследования.",
+          "target_ru": "имитируют"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Museum curators identified the ",
+          "target": "fake",
+          "sentence_after": " artifact during a routine inspection of the collection.",
+          "prefix_len": 2,
+          "audio_text": "Museum curators identified the fake artifact during a routine inspection of the collection.",
+          "ru": "Хранители музея обнаружили поддельный артефакт во время плановой проверки коллекции.",
+          "target_ru": "поддельный"
+        }
+      ]
+    },
+    {
+      "id": "det_0475",
+      "pack": "pack_10",
+      "lemma": "maintain",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Laboratory protocols help ",
+          "target": "maintain",
+          "sentence_after": " consistent temperature conditions for sensitive biological samples throughout testing.",
+          "prefix_len": 4,
+          "audio_text": "Laboratory protocols help maintain consistent temperature conditions for sensitive biological samples throughout testing.",
+          "ru": "Лабораторные протоколы помогают поддерживать стабильный температурный режим для чувствительных биологических образцов на протяжении всего тестирования.",
+          "target_ru": "поддерживать"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Student athletes must ",
+          "target": "maintain",
+          "sentence_after": " high grade point averages to remain eligible for competitions.",
+          "prefix_len": 4,
+          "audio_text": "Student athletes must maintain high grade point averages to remain eligible for competitions.",
+          "ru": "Студенты-спортсмены должны поддерживать высокий средний балл, чтобы сохранять допуск к соревнованиям.",
+          "target_ru": "поддерживать"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "environment",
+          "sentence_before": "Public parks ",
+          "target": "maintain",
+          "sentence_after": " local biodiversity by preserving natural habitats for native bird species.",
+          "prefix_len": 4,
+          "audio_text": "Public parks maintain local biodiversity by preserving natural habitats for native bird species.",
+          "ru": "Городские парки поддерживают местное биоразнообразие, сохраняя естественную среду обитания для местных видов птиц.",
+          "target_ru": "поддерживают"
+        }
+      ]
+    },
+    {
+      "id": "det_0476",
+      "pack": "pack_10",
+      "lemma": "corporate",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "New ",
+          "target": "corporate",
+          "sentence_after": " governance standards require greater transparency regarding executive pay and bonus structures.",
+          "prefix_len": 4,
+          "audio_text": "New corporate governance standards require greater transparency regarding executive pay and bonus structures.",
+          "ru": "Новые стандарты корпоративного управления требуют большей прозрачности в отношении окладов и систем премирования руководителей.",
+          "target_ru": "корпоративного"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Automated backup systems protect ",
+          "target": "corporate",
+          "sentence_after": " databases whenever regional power outages interrupt office operations.",
+          "prefix_len": 4,
+          "audio_text": "Automated backup systems protect corporate databases whenever regional power outages interrupt office operations.",
+          "ru": "Автоматизированные системы резервного копирования защищают корпоративные базы данных при любых региональных отключениях электроэнергии, прерывающих работу офисов.",
+          "target_ru": "корпоративные"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Management students study ",
+          "target": "corporate",
+          "sentence_after": " social responsibility within the context of global market ethics.",
+          "prefix_len": 4,
+          "audio_text": "Management students study corporate social responsibility within the context of global market ethics.",
+          "ru": "Студенты факультета менеджмента изучают корпоративную социальную ответственность в контексте глобальной рыночной этики.",
+          "target_ru": "корпоративную"
+        }
+      ]
+    },
+    {
+      "id": "det_0477",
+      "pack": "pack_10",
+      "lemma": "revenue",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Tax ",
+          "target": "revenue",
+          "sentence_after": " generated from tourism supports infrastructure improvements across the entire coastal region.",
+          "prefix_len": 3,
+          "audio_text": "Tax revenue generated from tourism supports infrastructure improvements across the entire coastal region.",
+          "ru": "Налоговые поступления от туризма позволяют финансировать модернизацию инфраструктуры во всём прибрежном регионе.",
+          "target_ru": "поступления"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Streaming platforms diversify ",
+          "target": "revenue",
+          "sentence_after": " streams by offering subscription models alongside targeted advertising slots.",
+          "prefix_len": 3,
+          "audio_text": "Streaming platforms diversify revenue streams by offering subscription models alongside targeted advertising slots.",
+          "ru": "Стриминговые платформы диверсифицируют источники доходов, сочетая подписные модели с таргетированными рекламными слотами.",
+          "target_ru": "доходов"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "University athletics departments track ticket ",
+          "target": "revenue",
+          "sentence_after": " to determine budget allocations for future seasons.",
+          "prefix_len": 3,
+          "audio_text": "University athletics departments track ticket revenue to determine budget allocations for future seasons.",
+          "ru": "Спортивные департаменты университетов отслеживают выручку от продажи билетов для распределения бюджетов на будущие сезоны.",
+          "target_ru": "выручку"
+        }
+      ]
+    },
+    {
+      "id": "det_0478",
+      "pack": "pack_10",
+      "lemma": "conflict",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "Internal ",
+          "target": "conflict",
+          "sentence_after": " often arises when personal values contradict professional expectations in the workplace.",
+          "prefix_len": 4,
+          "audio_text": "Internal conflict often arises when personal values contradict professional expectations in the workplace.",
+          "ru": "Внутренний конфликт часто возникает, когда личные ценности противоречат профессиональным ожиданиям на рабочем месте.",
+          "target_ru": "конфликт"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "history",
+          "sentence_before": "Territorial ",
+          "target": "conflict",
+          "sentence_after": " erupted across the borderlands soon after the central monarchy lost military authority.",
+          "prefix_len": 4,
+          "audio_text": "Territorial conflict erupted across the borderlands soon after the central monarchy lost military authority.",
+          "ru": "Территориальный конфликт вспыхнул на приграничных землях вскоре после того, как центральная монархия утратила военную власть.",
+          "target_ru": "конфликт"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Trained residence advisors mediate roommate ",
+          "target": "conflict",
+          "sentence_after": " before minor disagreements disrupt dormitory study spaces.",
+          "prefix_len": 4,
+          "audio_text": "Trained residence advisors mediate roommate conflict before minor disagreements disrupt dormitory study spaces.",
+          "ru": "Подготовленные кураторы общежитий помогают урегулировать конфликты между соседями по комнате, прежде чем мелкие разногласия нарушат учебную атмосферу.",
+          "target_ru": "конфликты"
+        }
+      ]
+    },
+    {
+      "id": "det_0479",
+      "pack": "pack_10",
+      "lemma": "determined",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "",
+          "target": "Determined",
+          "sentence_after": " scholars pursue rigorous research topics despite facing significant obstacles during their studies.",
+          "prefix_len": 5,
+          "audio_text": "Determined scholars pursue rigorous research topics despite facing significant obstacles during their studies.",
+          "ru": "Целеустремлённые учёные разрабатывают сложные исследовательские темы, несмотря на серьёзные препятствия в ходе работы.",
+          "target_ru": "Целеустремлённые"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Researchers ",
+          "target": "determined",
+          "sentence_after": " that specific enzyme concentrations directly influence the rate of chemical decay.",
+          "prefix_len": 5,
+          "audio_text": "Researchers determined that specific enzyme concentrations directly influence the rate of chemical decay.",
+          "ru": "Исследователи установили, что определённые концентрации ферментов напрямую влияют на скорость химического распада.",
+          "target_ru": "установили"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "psychology",
+          "sentence_before": "Highly ",
+          "target": "determined",
+          "sentence_after": " individuals typically display greater resilience when facing difficult or stressful scenarios.",
+          "prefix_len": 5,
+          "audio_text": "Highly determined individuals typically display greater resilience when facing difficult or stressful scenarios.",
+          "ru": "Крайне целеустремлённые люди обычно проявляют большую стойкость в трудных или стрессовых ситуациях.",
+          "target_ru": "целеустремлённые"
+        }
+      ]
+    },
+    {
+      "id": "det_0480",
+      "pack": "pack_10",
+      "lemma": "funding",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "External ",
+          "target": "funding",
+          "sentence_after": " supports specialized laboratories that facilitate groundbreaking research in modern physics departments.",
+          "prefix_len": 3,
+          "audio_text": "External funding supports specialized laboratories that facilitate groundbreaking research in modern physics departments.",
+          "ru": "Внешнее финансирование поддерживает специализированные лаборатории, обеспечивающие прорывные исследования на современных физических факультетах.",
+          "target_ru": "финансирование"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Government ",
+          "target": "funding",
+          "sentence_after": " for public works projects stimulates economic activity within underdeveloped urban neighborhoods.",
+          "prefix_len": 3,
+          "audio_text": "Government funding for public works projects stimulates economic activity within underdeveloped urban neighborhoods.",
+          "ru": "Государственное финансирование проектов общественных работ стимулирует экономическую активность в недостаточно развитых городских районах.",
+          "target_ru": "финансирование"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "environment",
+          "sentence_before": "International ",
+          "target": "funding",
+          "sentence_after": " initiatives provide resources for restoring degraded forest ecosystems across tropical regions.",
+          "prefix_len": 3,
+          "audio_text": "International funding initiatives provide resources for restoring degraded forest ecosystems across tropical regions.",
+          "ru": "Международные инициативы финансирования предоставляют ресурсы для восстановления деградировавших лесных экосистем в тропических регионах.",
+          "target_ru": "финансирования"
+        }
+      ]
+    },
+    {
+      "id": "det_0481",
+      "pack": "pack_10",
+      "lemma": "struggle",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Factory unions endured a decades-long ",
+          "target": "struggle",
+          "sentence_after": " to establish an eight-hour workday and safety inspections.",
+          "prefix_len": 4,
+          "audio_text": "Factory unions endured a decades-long struggle to establish an eight-hour workday and safety inspections.",
+          "ru": "Фабричные профсоюзы вели многолетнюю борьбу за установление восьмичасового рабочего дня и проверок техники безопасности.",
+          "target_ru": "борьбу"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "psychology",
+          "sentence_before": "Adolescents often experience an internal ",
+          "target": "struggle",
+          "sentence_after": " when defining their identity within peer groups.",
+          "prefix_len": 4,
+          "audio_text": "Adolescents often experience an internal struggle when defining their identity within peer groups.",
+          "ru": "Подростки часто переживают внутреннюю борьбу, определяя свою идентичность в кругу сверстников.",
+          "target_ru": "борьбу"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Freshmen report a daily ",
+          "target": "struggle",
+          "sentence_after": " balancing rigorous course loads with mandatory extracurricular activities.",
+          "prefix_len": 4,
+          "audio_text": "Freshmen report a daily struggle balancing rigorous course loads with mandatory extracurricular activities.",
+          "ru": "Первокурсники отмечают, что ежедневно сталкиваются с трудностями, совмещая высокую учебную нагрузку с обязательными внеучебными занятиями.",
+          "target_ru": "трудностями"
+        }
+      ]
+    },
+    {
+      "id": "det_0482",
+      "pack": "pack_10",
+      "lemma": "crisis",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Global markets reacted negatively to the sudden financial ",
+          "target": "crisis",
+          "sentence_after": " affecting several major banks.",
+          "prefix_len": 3,
+          "audio_text": "Global markets reacted negatively to the sudden financial crisis affecting several major banks.",
+          "ru": "Мировые рынки негативно отреагировали на внезапный финансовый кризис, затронувший несколько крупных банков.",
+          "target_ru": "кризис"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "environment",
+          "sentence_before": "Prolonged glacial melting has triggered a freshwater ",
+          "target": "crisis",
+          "sentence_after": " across densely populated Andean valleys.",
+          "prefix_len": 3,
+          "audio_text": "Prolonged glacial melting has triggered a freshwater crisis across densely populated Andean valleys.",
+          "ru": "Длительное таяние ледников спровоцировало кризис пресной воды в густонаселённых долинах Анд.",
+          "target_ru": "кризис"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Diplomats worked tirelessly to resolve the political ",
+          "target": "crisis",
+          "sentence_after": " that threatened regional peace treaties.",
+          "prefix_len": 3,
+          "audio_text": "Diplomats worked tirelessly to resolve the political crisis that threatened regional peace treaties.",
+          "ru": "Дипломаты неустанно работали над урегулированием политического кризиса, угрожавшего региональным мирным договорам.",
+          "target_ru": "кризиса"
+        }
+      ]
+    },
+    {
+      "id": "det_0483",
+      "pack": "pack_10",
+      "lemma": "estimated",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Researchers provided an ",
+          "target": "estimated",
+          "sentence_after": " value for the density of the newly discovered mineral.",
+          "prefix_len": 4,
+          "audio_text": "Researchers provided an estimated value for the density of the newly discovered mineral.",
+          "ru": "Исследователи привели расчётное значение плотности недавно открытого минерала.",
+          "target_ru": "расчётное"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Treasury economists ",
+          "target": "estimated",
+          "sentence_after": " that rising fuel expenses would reduce quarterly household spending by four percent.",
+          "prefix_len": 4,
+          "audio_text": "Treasury economists estimated that rising fuel expenses would reduce quarterly household spending by four percent.",
+          "ru": "Экономисты министерства финансов подсчитали, что рост расходов на топливо сократит квартальные траты домохозяйств на четыре процента.",
+          "target_ru": "подсчитали"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Cloud engineers published an ",
+          "target": "estimated",
+          "sentence_after": " repair timeline after a fiber cut disrupted regional traffic.",
+          "prefix_len": 4,
+          "audio_text": "Cloud engineers published an estimated repair timeline after a fiber cut disrupted regional traffic.",
+          "ru": "Инженеры облачной инфраструктуры опубликовали ориентировочные сроки ремонта после того, как обрыв оптоволокна нарушил региональный трафик.",
+          "target_ru": "ориентировочные"
+        }
+      ]
+    },
+    {
+      "id": "det_0484",
+      "pack": "pack_10",
+      "lemma": "desire",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "psychology",
+          "sentence_before": "Intrinsic motivation stems from a genuine ",
+          "target": "desire",
+          "sentence_after": " to master complex academic subject matter.",
+          "prefix_len": 3,
+          "audio_text": "Intrinsic motivation stems from a genuine desire to master complex academic subject matter.",
+          "ru": "Внутренняя мотивация возникает из искреннего стремления освоить сложный учебный материал.",
+          "target_ru": "стремления"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Student leaders expressed a strong ",
+          "target": "desire",
+          "sentence_after": " for more collaborative workspaces in the library.",
+          "prefix_len": 3,
+          "audio_text": "Student leaders expressed a strong desire for more collaborative workspaces in the library.",
+          "ru": "Лидеры студенческого самоуправления выразили сильное желание расширить пространства для совместной работы в библиотеке.",
+          "target_ru": "желание"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "European monarchs funded risky ocean voyages driven by a ",
+          "target": "desire",
+          "sentence_after": " to bypass overland spice monopolies.",
+          "prefix_len": 3,
+          "audio_text": "European monarchs funded risky ocean voyages driven by a desire to bypass overland spice monopolies.",
+          "ru": "Европейские монархи финансировали рискованные морские экспедиции, движимые стремлением обойти сухопутные монополии на торговлю пряностями.",
+          "target_ru": "стремлением"
+        }
+      ]
+    },
+    {
+      "id": "det_0485",
+      "pack": "pack_10",
+      "lemma": "assembly",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "Robotic arms facilitate the rapid ",
+          "target": "assembly",
+          "sentence_after": " of precision components on the factory floor.",
+          "prefix_len": 4,
+          "audio_text": "Robotic arms facilitate the rapid assembly of precision components on the factory floor.",
+          "ru": "Роботизированные манипуляторы обеспечивают быструю сборку прецизионных компонентов в заводском цеху.",
+          "target_ru": "сборку"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "history",
+          "sentence_before": "The constitutional ",
+          "target": "assembly",
+          "sentence_after": " drafted new laws to stabilize the nation after the revolution.",
+          "prefix_len": 4,
+          "audio_text": "The constitutional assembly drafted new laws to stabilize the nation after the revolution.",
+          "ru": "Учредительное собрание разработало новые законы для стабилизации государства после революции.",
+          "target_ru": "собрание"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Deans called an autumn ",
+          "target": "assembly",
+          "sentence_after": " to outline upcoming renovations to the engineering library.",
+          "prefix_len": 4,
+          "audio_text": "Deans called an autumn assembly to outline upcoming renovations to the engineering library.",
+          "ru": "Деканы созвали осеннее собрание, чтобы представить планы предстоящего ремонта инженерной библиотеки.",
+          "target_ru": "собрание"
+        }
+      ]
+    },
+    {
+      "id": "det_0486",
+      "pack": "pack_10",
+      "lemma": "medium",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Light waves travel through a transparent ",
+          "target": "medium",
+          "sentence_after": " at speeds dictated by refractive indices.",
+          "prefix_len": 3,
+          "audio_text": "Light waves travel through a transparent medium at speeds dictated by refractive indices.",
+          "ru": "Световые волны распространяются через прозрачную среду со скоростями, определяемыми показателями преломления.",
+          "target_ru": "среду"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Digital tablets serve as a primary ",
+          "target": "medium",
+          "sentence_after": " for creative illustration and graphic design.",
+          "prefix_len": 3,
+          "audio_text": "Digital tablets serve as a primary medium for creative illustration and graphic design.",
+          "ru": "Графические планшеты служат основным средством для творческой иллюстрации и графического дизайна.",
+          "target_ru": "средством"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Oil painting remains a popular ",
+          "target": "medium",
+          "sentence_after": " among undergraduates completing their studio art portfolios.",
+          "prefix_len": 3,
+          "audio_text": "Oil painting remains a popular medium among undergraduates completing their studio art portfolios.",
+          "ru": "Масляная живопись остаётся популярной техникой среди студентов бакалавриата, готовящих художественные портфолио.",
+          "target_ru": "техникой"
+        }
+      ]
+    },
+    {
+      "id": "det_0487",
+      "pack": "pack_10",
+      "lemma": "solo",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "One astronaut completed a ",
+          "target": "solo",
+          "sentence_after": " spacewalk outside the orbital station to replace a faulty valve.",
+          "prefix_len": 2,
+          "audio_text": "One astronaut completed a solo spacewalk outside the orbital station to replace a faulty valve.",
+          "ru": "Один астронавт совершил одиночный выход в открытый космос за пределы орбитальной станции для замены неисправного клапана.",
+          "target_ru": "одиночный"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "Music majors must prepare a ",
+          "target": "solo",
+          "sentence_after": " performance for their final jury examination requirement.",
+          "prefix_len": 2,
+          "audio_text": "Music majors must prepare a solo performance for their final jury examination requirement.",
+          "ru": "Студенты музыкальных специальностей обязаны подготовить сольное выступление для итогового экзамена перед комиссией.",
+          "target_ru": "сольное"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "psychology",
+          "sentence_before": "Introverted participants performed faster on ",
+          "target": "solo",
+          "sentence_after": " problem-solving puzzles than on collaborative group tasks.",
+          "prefix_len": 2,
+          "audio_text": "Introverted participants performed faster on solo problem-solving puzzles than on collaborative group tasks.",
+          "ru": "Участники-интроверты быстрее справлялись с индивидуальными логическими головоломками, чем с совместными групповыми заданиями.",
+          "target_ru": "индивидуальными"
+        }
+      ]
+    },
+    {
+      "id": "det_0488",
+      "pack": "pack_10",
+      "lemma": "facility",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Athletes utilize the new training ",
+          "target": "facility",
+          "sentence_after": " to improve their physical performance and endurance.",
+          "prefix_len": 4,
+          "audio_text": "Athletes utilize the new training facility to improve their physical performance and endurance.",
+          "ru": "Спортсмены используют новый тренировочный комплекс для повышения физической формы и выносливости.",
+          "target_ru": "комплекс"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "The cleanroom ",
+          "target": "facility",
+          "sentence_after": " filters airborne dust to prevent contamination during delicate microchip testing.",
+          "prefix_len": 4,
+          "audio_text": "The cleanroom facility filters airborne dust to prevent contamination during delicate microchip testing.",
+          "ru": "Комплекс чистых помещений отфильтровывает пыль в воздухе, чтобы предотвратить загрязнение при тонком тестировании микросхем.",
+          "target_ru": "Комплекс"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "A regional development bank operates a credit ",
+          "target": "facility",
+          "sentence_after": " offering low-interest loans to rural manufacturers.",
+          "prefix_len": 4,
+          "audio_text": "A regional development bank operates a credit facility offering low-interest loans to rural manufacturers.",
+          "ru": "Региональный банк развития предоставляет кредитную линию с льготными займами для сельских производителей.",
+          "target_ru": "линию"
+        }
+      ]
+    },
+    {
+      "id": "det_0489",
+      "pack": "pack_10",
+      "lemma": "hang",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Campus clubs routinely ",
+          "target": "hang",
+          "sentence_after": " event banners from the library balcony before spring orientation week.",
+          "prefix_len": 2,
+          "audio_text": "Campus clubs routinely hang event banners from the library balcony before spring orientation week.",
+          "ru": "Студенческие клубы регулярно вывешивают афиши мероприятий на балконе библиотеки перед весенней ознакомительной неделей.",
+          "target_ru": "вывешивают"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Sensors ",
+          "target": "hang",
+          "sentence_after": " from the forest canopy to monitor humidity levels and insect activity.",
+          "prefix_len": 2,
+          "audio_text": "Sensors hang from the forest canopy to monitor humidity levels and insect activity.",
+          "ru": "Датчики подвешены в кронах лесных деревьев для контроля уровня влажности и активности насекомых.",
+          "target_ru": "подвешены"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "history",
+          "sentence_before": "Museum curators used braided steel wires to ",
+          "target": "hang",
+          "sentence_after": " large oil portraits along high plaster walls.",
+          "prefix_len": 2,
+          "audio_text": "Museum curators used braided steel wires to hang large oil portraits along high plaster walls.",
+          "ru": "Хранители музея использовали плетёные стальные тросы, чтобы повесить крупные портреты маслом вдоль высоких оштукатуренных стен.",
+          "target_ru": "повесить"
+        }
+      ]
+    },
+    {
+      "id": "det_0490",
+      "pack": "pack_10",
+      "lemma": "info",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "The admissions office hosts an online ",
+          "target": "info",
+          "sentence_after": " session every Thursday for prospective transfer students.",
+          "prefix_len": 2,
+          "audio_text": "The admissions office hosts an online info session every Thursday for prospective transfer students.",
+          "ru": "Приёмная комиссия каждый четверг проводит информационную онлайн-встречу для студентов, планирующих перевод из других вузов.",
+          "target_ru": "информационную"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Password managers encrypt login ",
+          "target": "info",
+          "sentence_after": " locally before syncing saved credentials across personal devices.",
+          "prefix_len": 2,
+          "audio_text": "Password managers encrypt login info locally before syncing saved credentials across personal devices.",
+          "ru": "Менеджеры паролей шифруют данные для входа локально перед синхронизацией сохранённых учётных записей между личными устройствами.",
+          "target_ru": "данные"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "Small retailers update their contact ",
+          "target": "info",
+          "sentence_after": " on local maps before launching seasonal clearance sales.",
+          "prefix_len": 2,
+          "audio_text": "Small retailers update their contact info on local maps before launching seasonal clearance sales.",
+          "ru": "Небольшие магазины обновляют контактную информацию на локальных картах перед запуском сезонных распродаж.",
+          "target_ru": "информацию"
+        }
+      ]
+    },
+    {
+      "id": "det_0491",
+      "pack": "pack_10",
+      "lemma": "statistics",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Researchers utilize advanced ",
+          "target": "statistics",
+          "sentence_after": " to validate experimental results against potential random error.",
+          "prefix_len": 5,
+          "audio_text": "Researchers utilize advanced statistics to validate experimental results against potential random error.",
+          "ru": "Исследователи применяют продвинутую статистику для проверки экспериментальных результатов на возможную случайную погрешность.",
+          "target_ru": "статистику"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Government agencies release monthly ",
+          "target": "statistics",
+          "sentence_after": " regarding national labor force participation and wages.",
+          "prefix_len": 5,
+          "audio_text": "Government agencies release monthly statistics regarding national labor force participation and wages.",
+          "ru": "Государственные ведомства ежемесячно публикуют статистику об уровне участия населения в рабочей силе и заработной плате.",
+          "target_ru": "статистику"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "University departments publish annual ",
+          "target": "statistics",
+          "sentence_after": " detailing enrollment trends across various academic disciplines.",
+          "prefix_len": 5,
+          "audio_text": "University departments publish annual statistics detailing enrollment trends across various academic disciplines.",
+          "ru": "Кафедры университета выпускают ежегодную статистику, отражающую динамику набора студентов по различным учебным дисциплинам.",
+          "target_ru": "статистику"
+        }
+      ]
+    },
+    {
+      "id": "det_0492",
+      "pack": "pack_10",
+      "lemma": "switch",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "technology",
+          "sentence_before": "IT technicians replaced the overloaded network ",
+          "target": "switch",
+          "sentence_after": " to restore gigabit speeds across the lab.",
+          "prefix_len": 3,
+          "audio_text": "IT technicians replaced the overloaded network switch to restore gigabit speeds across the lab.",
+          "ru": "ИТ-специалисты заменили перегруженный сетевой коммутатор, чтобы восстановить гигабитную скорость в лаборатории.",
+          "target_ru": "коммутатор"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "psychology",
+          "sentence_before": "Bilingual speakers quickly ",
+          "target": "switch",
+          "sentence_after": " between grammatical frameworks when answering questions in different languages.",
+          "prefix_len": 3,
+          "audio_text": "Bilingual speakers quickly switch between grammatical frameworks when answering questions in different languages.",
+          "ru": "Билингвы быстро переключаются между грамматическими системами, отвечая на вопросы на разных языках.",
+          "target_ru": "переключаются"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Students frequently request a ",
+          "target": "switch",
+          "sentence_after": " between elective courses during the registration window.",
+          "prefix_len": 3,
+          "audio_text": "Students frequently request a switch between elective courses during the registration window.",
+          "ru": "Студенты часто запрашивают переход на другой курс по выбору в период регистрации.",
+          "target_ru": "переход"
+        }
+      ]
+    },
+    {
+      "id": "det_0493",
+      "pack": "pack_10",
+      "lemma": "threat",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "environment",
+          "sentence_before": "Invasive zebra mussels pose a serious ",
+          "target": "threat",
+          "sentence_after": " to native freshwater habitats across the Great Lakes.",
+          "prefix_len": 3,
+          "audio_text": "Invasive zebra mussels pose a serious threat to native freshwater habitats across the Great Lakes.",
+          "ru": "Инвазивные речные дрейссены представляют серьёзную угрозу для местных пресноводных экосистем Великих озёр.",
+          "target_ru": "угрозу"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "history",
+          "sentence_before": "Diplomatic leaders perceived an immediate ",
+          "target": "threat",
+          "sentence_after": " from expanding military alliances across borders.",
+          "prefix_len": 3,
+          "audio_text": "Diplomatic leaders perceived an immediate threat from expanding military alliances across borders.",
+          "ru": "Дипломатические лидеры усмотрели непосредственную угрозу в расширении военных союзов по ту сторону границ.",
+          "target_ru": "угрозу"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "technology",
+          "sentence_before": "Cybersecurity firms monitor every emerging ",
+          "target": "threat",
+          "sentence_after": " targeting sensitive institutional database management systems.",
+          "prefix_len": 3,
+          "audio_text": "Cybersecurity firms monitor every emerging threat targeting sensitive institutional database management systems.",
+          "ru": "Компании по кибербезопасности отслеживают каждую новую угрозу, нацеленную на конфиденциальные системы управления базами данных организаций.",
+          "target_ru": "угрозу"
+        }
+      ]
+    },
+    {
+      "id": "det_0494",
+      "pack": "pack_10",
+      "lemma": "delivery",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "campus",
+          "sentence_before": "Online lecture ",
+          "target": "delivery",
+          "sentence_after": " requires stable internet connections for all enrolled distance students.",
+          "prefix_len": 4,
+          "audio_text": "Online lecture delivery requires stable internet connections for all enrolled distance students.",
+          "ru": "Проведение онлайн-лекций требует стабильного интернет-соединения для всех зачисленных студентов дистанционного обучения.",
+          "target_ru": "Проведение"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Supply chain optimization improves the speed of freight ",
+          "target": "delivery",
+          "sentence_after": " across major markets.",
+          "prefix_len": 4,
+          "audio_text": "Supply chain optimization improves the speed of freight delivery across major markets.",
+          "ru": "Оптимизация цепочек поставок повышает скорость доставки грузов на ключевых рынках.",
+          "target_ru": "доставки"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "science",
+          "sentence_before": "Targeted nanoparticle ",
+          "target": "delivery",
+          "sentence_after": " systems carry chemotherapy drugs directly into tumors while sparing healthy cells.",
+          "prefix_len": 4,
+          "audio_text": "Targeted nanoparticle delivery systems carry chemotherapy drugs directly into tumors while sparing healthy cells.",
+          "ru": "Системы адресной доставки на основе наночастиц переносят химиотерапевтические препараты непосредственно в опухоли, не повреждая здоровые клетки.",
+          "target_ru": "доставки"
+        }
+      ]
+    },
+    {
+      "id": "det_0495",
+      "pack": "pack_10",
+      "lemma": "instance",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Archival treaties document only one ",
+          "target": "instance",
+          "sentence_after": " in which both rival kingdoms shared customs revenue.",
+          "prefix_len": 4,
+          "audio_text": "Archival treaties document only one instance in which both rival kingdoms shared customs revenue.",
+          "ru": "В архивных договорах зафиксирован лишь один случай, когда оба соперничающих королевства делили таможенные доходы.",
+          "target_ru": "случай"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Astronomers catalog every observed ",
+          "target": "instance",
+          "sentence_after": " of a solar flare disrupting high-frequency radio signals.",
+          "prefix_len": 4,
+          "audio_text": "Astronomers catalog every observed instance of a solar flare disrupting high-frequency radio signals.",
+          "ru": "Астрономы каталогизируют каждый зафиксированный случай нарушения высокочастотной радиосвязи из-за солнечной вспышки.",
+          "target_ru": "случай"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Course instructors must report every confirmed ",
+          "target": "instance",
+          "sentence_after": " of plagiarism to the undergraduate honor council.",
+          "prefix_len": 4,
+          "audio_text": "Course instructors must report every confirmed instance of plagiarism to the undergraduate honor council.",
+          "ru": "Преподаватели курсов обязаны сообщать о каждом подтверждённом случае плагиата в совет чести бакалавриата.",
+          "target_ru": "случае"
+        }
+      ]
+    },
+    {
+      "id": "det_0496",
+      "pack": "pack_10",
+      "lemma": "heaven",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "Classical Greek poets portrayed ",
+          "target": "heaven",
+          "sentence_after": " as the distant home of immortal deities above Mount Olympus.",
+          "prefix_len": 3,
+          "audio_text": "Classical Greek poets portrayed heaven as the distant home of immortal deities above Mount Olympus.",
+          "ru": "Древнегреческие поэты изображали небеса как далёкую обитель бессмертных богов над горой Олимп.",
+          "target_ru": "небеса"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "psychology",
+          "sentence_before": "Cross-cultural surveys examine how beliefs about ",
+          "target": "heaven",
+          "sentence_after": " shape mourning rituals and grief recovery.",
+          "prefix_len": 3,
+          "audio_text": "Cross-cultural surveys examine how beliefs about heaven shape mourning rituals and grief recovery.",
+          "ru": "Межкультурные исследования изучают, как представления о рае формируют траурные обряды и процесс переживания утраты.",
+          "target_ru": "рае"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Art history lectures analyzed how Renaissance painters depicted ",
+          "target": "heaven",
+          "sentence_after": " across cathedral ceiling frescoes.",
+          "prefix_len": 3,
+          "audio_text": "Art history lectures analyzed how Renaissance painters depicted heaven across cathedral ceiling frescoes.",
+          "ru": "На лекциях по истории искусства разбирали, как художники эпохи Возрождения изображали небеса на потолочных фресках соборов.",
+          "target_ru": "небеса"
+        }
+      ]
+    },
+    {
+      "id": "det_0497",
+      "pack": "pack_10",
+      "lemma": "senator",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "The veteran ",
+          "target": "senator",
+          "sentence_after": " drafted legislation to reform public transportation infrastructure funding models.",
+          "prefix_len": 3,
+          "audio_text": "The veteran senator drafted legislation to reform public transportation infrastructure funding models.",
+          "ru": "Опытный сенатор подготовил законопроект о реформировании моделей финансирования инфраструктуры общественного транспорта.",
+          "target_ru": "сенатор"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "campus",
+          "sentence_before": "One student ",
+          "target": "senator",
+          "sentence_after": " proposed changes to the campus dining hall budget allocations.",
+          "prefix_len": 3,
+          "audio_text": "One student senator proposed changes to the campus dining hall budget allocations.",
+          "ru": "Один студенческий сенатор предложил внести изменения в распределение бюджета университетской столовой.",
+          "target_ru": "сенатор"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "economics",
+          "sentence_before": "A senior ",
+          "target": "senator",
+          "sentence_after": " introduced legislation requiring public audits of federal agricultural export subsidies.",
+          "prefix_len": 3,
+          "audio_text": "A senior senator introduced legislation requiring public audits of federal agricultural export subsidies.",
+          "ru": "Старший сенатор внёс законопроект, требующий публичного аудита федеральных субсидий на экспорт сельхозпродукции.",
+          "target_ru": "сенатор"
+        }
+      ]
+    },
+    {
+      "id": "det_0498",
+      "pack": "pack_10",
+      "lemma": "scheme",
+      "cefr": "B2",
+      "category": "b2_collocation",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "economics",
+          "sentence_before": "Federal regulators dismantled a fraudulent investment ",
+          "target": "scheme",
+          "sentence_after": " that promised guaranteed double-digit returns to retirees.",
+          "prefix_len": 3,
+          "audio_text": "Federal regulators dismantled a fraudulent investment scheme that promised guaranteed double-digit returns to retirees.",
+          "ru": "Федеральные регуляторы пресекли мошенническую инвестиционную схему, обещавшую пенсионерам гарантированную двузначную доходность.",
+          "target_ru": "схему"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "technology",
+          "sentence_before": "Interface designers selected a high-contrast color ",
+          "target": "scheme",
+          "sentence_after": " to improve readability for users with low vision.",
+          "prefix_len": 3,
+          "audio_text": "Interface designers selected a high-contrast color scheme to improve readability for users with low vision.",
+          "ru": "Дизайнеры интерфейсов выбрали высококонтрастную цветовую схему для улучшения читаемости для пользователей со слабым зрением.",
+          "target_ru": "схему"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Literature seminars often compare the strict rhyme ",
+          "target": "scheme",
+          "sentence_after": " of Italian sonnets with free verse.",
+          "prefix_len": 3,
+          "audio_text": "Literature seminars often compare the strict rhyme scheme of Italian sonnets with free verse.",
+          "ru": "На семинарах по литературе часто сравнивают строгую схему рифмовки итальянских сонетов со свободным стихом.",
+          "target_ru": "схему"
+        }
+      ]
+    },
+    {
+      "id": "det_0499",
+      "pack": "pack_10",
+      "lemma": "assume",
+      "cefr": "B2",
+      "category": "grammar_trap",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "science",
+          "sentence_before": "Introductory physics equations ",
+          "target": "assume",
+          "sentence_after": " zero air resistance when predicting the trajectory of falling objects.",
+          "prefix_len": 3,
+          "audio_text": "Introductory physics equations assume zero air resistance when predicting the trajectory of falling objects.",
+          "ru": "Уравнения вводного курса физики предполагают нулевое сопротивление воздуха при расчёте траектории падающих тел.",
+          "target_ru": "предполагают"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "economics",
+          "sentence_before": "Most textbook pricing models ",
+          "target": "assume",
+          "sentence_after": " fixed manufacturing costs when illustrating short-run supply curves.",
+          "prefix_len": 3,
+          "audio_text": "Most textbook pricing models assume fixed manufacturing costs when illustrating short-run supply curves.",
+          "ru": "Большинство учебных моделей ценообразования предполагают фиксированные производственные издержки при иллюстрации краткосрочных кривых предложения.",
+          "target_ru": "предполагают"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Professors might ",
+          "target": "assume",
+          "sentence_after": " students possess foundational knowledge before starting advanced seminar discussions.",
+          "prefix_len": 3,
+          "audio_text": "Professors might assume students possess foundational knowledge before starting advanced seminar discussions.",
+          "ru": "Преподаватели могут предполагать, что студенты владеют базовыми знаниями, прежде чем переходить к сложным дискуссиям на семинарах.",
+          "target_ru": "предполагать"
+        }
+      ]
+    },
+    {
+      "id": "det_0500",
+      "pack": "pack_10",
+      "lemma": "navy",
+      "cefr": "B2",
+      "category": "b1_b2_core",
+      "contexts": [
+        {
+          "ctx_id": 0,
+          "domain": "history",
+          "sentence_before": "The national ",
+          "target": "navy",
+          "sentence_after": " expanded its fleet to protect critical maritime trade routes.",
+          "prefix_len": 2,
+          "audio_text": "The national navy expanded its fleet to protect critical maritime trade routes.",
+          "ru": "Национальный военно-морской флот расширил свой состав для защиты важнейших морских торговых путей.",
+          "target_ru": "военно-морской флот"
+        },
+        {
+          "ctx_id": 1,
+          "domain": "science",
+          "sentence_before": "Oceanographers partnered with the ",
+          "target": "navy",
+          "sentence_after": " to chart underwater volcanic ridges using sonar ships.",
+          "prefix_len": 2,
+          "audio_text": "Oceanographers partnered with the navy to chart underwater volcanic ridges using sonar ships.",
+          "ru": "Океанографы в партнёрстве с военно-морским флотом нанесли на карту подводные вулканические хребты с помощью гидролокационных судов.",
+          "target_ru": "военно-морским флотом"
+        },
+        {
+          "ctx_id": 2,
+          "domain": "campus",
+          "sentence_before": "Graduating seniors wear dark ",
+          "target": "navy",
+          "sentence_after": " gowns trimmed with gold stripes during spring commencement.",
+          "prefix_len": 2,
+          "audio_text": "Graduating seniors wear dark navy gowns trimmed with gold stripes during spring commencement.",
+          "ru": "Выпускники надевают тёмно-синие мантии с золотыми полосами на весеннюю церемонию вручения дипломов.",
+          "target_ru": "тёмно-синие"
+        }
+      ]
+    }
+  ]
+}

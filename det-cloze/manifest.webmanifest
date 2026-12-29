@@ -1,0 +1,9 @@
+{
+  "name": "DET Cloze",
+  "short_name": "DET Cloze",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#4F46E5",
+  "lang": "en-US"
+}

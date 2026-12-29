@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="theme-color" content="#EDF1F8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>DET Cloze</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234F46E5'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-size='14' font-weight='800' fill='%23FFFFFF'%3ED%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./css/theme.css?v=465606e9" />
+  <link rel="stylesheet" href="./css/views.css?v=465606e9" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- ==================== BOOT SPLASH ==================== -->
+    <div id="boot-splash" class="boot-splash" role="status" aria-live="polite" aria-label="Loading DET Cloze">
+      <div class="boot-splash-card">
+        <div class="boot-logo" aria-hidden="true">D</div>
+        <div class="boot-title">DET Cloze</div>
+        <div id="boot-status" class="boot-status">Loading your academic workspace...</div>
+        <div id="boot-progress-track" class="boot-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10">
+          <div id="boot-progress-fill" class="boot-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 1: HOME ==================== -->
+    <section id="view-home" class="view">
+      <header class="top-bar">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">D</div>
+          <div class="brand-title">DET Cloze</div>
+        </div>
+        <div class="bar-actions">
+          <button id="btn-home-nav-study" type="button" class="home-nav-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              <path d="M8 7h8" />
+            </svg>
+            <span>Study</span>
+          </button>
+          <button id="btn-home-nav-analytics" type="button" class="home-nav-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+            </svg>
+            <span>Analytics</span>
+          </button>
+          <button id="btn-home-nav-settings" type="button" class="btn btn-ghost btn-tap48" aria-label="Settings" title="Settings">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="scroll-pane">
+        <div id="home-dashboard" class="stack">
+          <div class="stats-grid">
+            <button id="home-cnt-due" type="button" class="stat-card">
+              <div id="val-due" class="stat-num" style="color:var(--primary-blue);">0</div>
+              <div class="stat-label">Due</div>
+            </button>
+            <button id="home-cnt-learning" type="button" class="stat-card stat-learning">
+              <div id="val-learning" class="stat-num">0</div>
+              <div class="stat-label">In Study</div>
+            </button>
+            <button id="home-cnt-mastered" type="button" class="stat-card stat-mastered">
+              <div id="val-mastered" class="stat-num">0</div>
+              <div class="stat-label">Known</div>
+            </button>
+          </div>
+
+          <div class="card stack home-start-card">
+            <div id="home-daily-goal-wrap" class="stack" style="gap:6px;">
+              <div class="row-between">
+                <span id="home-due-line" style="font-size:13.5px; font-weight:600; color:var(--ink-soft);">New today</span>
+                <span id="home-daily-goal-rem" style="font-size:14px; font-weight:700; color:var(--ink);">0 / 10</span>
+              </div>
+              <div id="home-daily-goal-bar" class="daily-goal-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div id="home-daily-goal-fill" class="daily-goal-fill"></div>
+              </div>
+            </div>
+
+            <div class="start-btn-wrap">
+              <button id="btn-start-study" type="button" class="btn btn-primary btn-lg home-start-btn">
+                <span id="btn-start-label">Start Session</span>
+              </button>
+              <button id="btn-session-options" type="button" class="start-options-btn" aria-label="Session options" title="Session options">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="7" x2="20" y2="7" />
+                  <circle cx="9" cy="7" r="2.2" fill="var(--primary)" />
+                  <line x1="4" y1="17" x2="20" y2="17" />
+                  <circle cx="15" cy="17" r="2.2" fill="var(--primary)" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="home-overview-card" class="card stack" style="gap:12px;">
+            <div class="row-between">
+              <div style="font-size:16px; font-weight:700; color:var(--ink);">DET Academic Pool</div>
+              <button id="btn-home-view-analytics" type="button" class="home-text-link">View Analytics</button>
+            </div>
+
+            <div class="course-prog-wrap">
+              <div class="row-between">
+                <span class="muted-xs">700 lemmas · 2,100 contexts · 3x rotation</span>
+                <span id="home-pool-count" style="font-size:12.5px; font-weight:700; color:var(--primary-dark);">0 / 700</span>
+              </div>
+              <div class="course-prog-track">
+                <div id="home-pool-fill" class="course-prog-fill"></div>
+              </div>
+            </div>
+
+            <div class="wd-metrics-bar">
+              <div class="wd-metric-cell">
+                <div id="home-stat-acc7" class="wd-metric-val">--</div>
+                <div class="wd-metric-lbl">7d Acc</div>
+              </div>
+              <div class="wd-metric-cell">
+                <div id="home-stat-streak" class="wd-metric-val">0d</div>
+                <div class="wd-metric-lbl">Streak</div>
+              </div>
+              <div class="wd-metric-cell">
+                <div id="home-stat-retired" class="wd-metric-val">0</div>
+                <div class="wd-metric-lbl">Retired</div>
+              </div>
+              <div class="wd-metric-cell">
+                <div id="home-stat-median" class="wd-metric-val">--</div>
+                <div class="wd-metric-lbl">Median</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW 2: STUDY SESSION ==================== -->
+    <section id="view-session" class="view hidden" aria-label="Study view">
+      <header class="top-bar study-header">
+        <button id="btn-study-back" type="button" class="btn header-icon-btn" aria-label="Back to Home" title="Back to Home">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+
+        <div class="study-header-center">
+          <span id="study-phase-pill" class="study-phase-pill">DET C-Test</span>
+          <div class="study-prog-track">
+            <div id="study-progress-fill" class="study-prog-fill"></div>
+          </div>
+          <span id="study-status-text" class="study-counter">New 0/10 · Due 0</span>
+        </div>
+
+        <div class="study-header-right">
+          <button id="btn-study-sfx" type="button" class="btn header-icon-btn" aria-label="Sound effects on" title="Sound effects">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18V5l12-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="18" cy="16" r="3" />
+              <line id="sfx-mute-slash" class="hidden" x1="3" y1="3" x2="21" y2="21" />
+            </svg>
+          </button>
+          <button id="btn-study-settings" type="button" class="btn header-icon-btn" aria-label="Settings" title="Settings">
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+          <button id="btn-study-menu" type="button" class="btn header-icon-btn" aria-label="Session Menu" title="Session Menu">
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="train-body">
+        <div id="study-card" class="cloze-card">
+          <p id="study-sentence" class="cloze-sentence">Loading cards...</p>
+
+          <div id="sc-tr-row" class="en-translation-box hidden">
+            <p id="sc-tr" class="en-inline" lang="ru"></p>
+            <div id="sc-target-ru" class="tr-target-meaning hidden" lang="ru"></div>
+          </div>
+
+          <div id="sc-meta-row" class="sc-meta-footer">
+            <div class="row-wrap sc-meta-tags">
+              <span id="sc-cefr" class="badge pill-verb">B2</span>
+              <span id="sc-domain" class="badge badge-pos-muted">campus</span>
+              <span id="sc-category" class="badge pill-noun">Core</span>
+              <span id="study-rem-badge" class="badge badge-primary hidden" aria-live="polite"></span>
+            </div>
+            <div class="sc-meta-actions">
+              <button id="btn-known" type="button" class="btn btn-primary-soft btn-xs hidden">Already know (K)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="feedback-region">
+          <div id="study-diff-box" class="feedback-banner hidden" aria-live="polite"></div>
+        </div>
+
+        <div id="study-done-card" class="card stack hidden" style="text-align:center; padding-top:20px;">
+          <h2 style="margin:0; font-size:20px;">Session Complete</h2>
+          <p id="study-done-sub" class="muted-xs" style="margin:0;">Daily cap reached and no reviews are due right now.</p>
+          <div class="stack" style="gap:8px; padding-top:4px;">
+            <button id="btn-study-extra-new" type="button" class="btn btn-primary btn-lg">+5 Extra New Cards Today</button>
+            <button id="btn-study-done-analytics" type="button" class="btn btn-neutral btn-lg">View Analytics</button>
+            <button id="btn-study-done-home" type="button" class="btn btn-ghost">Back to Home</button>
+          </div>
+        </div>
+      </main>
+
+      <div id="study-input-dock" class="bottom-dock">
+        <div class="input-row">
+          <div class="dock-audio-slot">
+            <button id="btn-study-audio" type="button" class="btn header-icon-btn dock-audio-btn" aria-label="Play English sentence audio" title="Listen (tap twice for slow)"></button>
+          </div>
+          <div id="study-input-wrap" class="input-field-wrap">
+            <input
+              id="study-input"
+              class="text-input"
+              type="search"
+              lang="en-US"
+              inputmode="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              aria-autocomplete="none"
+              data-lpignore="true"
+              data-1p-ignore="true"
+              data-form-type="other"
+              enterkeyhint="done"
+              placeholder="Type full word..."
+              aria-label="Missing English word"
+            />
+          </div>
+          <button id="btn-study-action" type="button" class="btn btn-primary dock-primary-btn">Submit</button>
+        </div>
+      </div>
+
+      <div id="study-walk-wrap" class="bottom-dock hidden">
+        <button id="btn-walk-reveal" type="button" class="btn btn-primary btn-lg">Tap to Reveal Answer</button>
+        <div id="study-walk-grade-row" class="walk-grade-grid hidden">
+          <button id="btn-walk-miss" type="button" class="btn btn-rose-soft btn-lg">Again</button>
+          <button id="btn-walk-pass" type="button" class="btn btn-emerald btn-lg">Good</button>
+        </div>
+        <div class="row-between">
+          <button id="btn-walk-audio" type="button" class="btn btn-audio-subtle btn-xs">Listen</button>
+          <button id="btn-walk-next" type="button" class="btn btn-primary btn-sm hidden">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ANALYTICS ==================== -->
+    <section id="view-analytics" class="view hidden" aria-label="Analytics dashboard">
+      <header class="top-bar">
+        <button id="btn-analytics-back" type="button" class="btn btn-ghost btn-tap48" aria-label="Back to Home">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+        <div style="font-size:16px; font-weight:700;">Analytics</div>
+        <div style="width:48px;"></div>
+      </header>
+      <main class="scroll-pane">
+        <div id="analytics-root" class="stack"></div>
+      </main>
+    </section>
+
+    <!-- ==================== OVERLAY: SETTINGS & SYNC ==================== -->
+    <div id="overlay-settings" class="overlay-backdrop hidden" role="dialog" aria-modal="true" aria-label="Settings">
+      <div class="overlay-sheet">
+        <header class="top-bar">
+          <button id="btn-settings-close" type="button" class="btn btn-ghost btn-tap48" aria-label="Close Settings">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <div style="font-size:16px; font-weight:700;">Settings &amp; Sync</div>
+          <div style="width:48px;"></div>
+        </header>
+
+        <main class="scroll-pane">
+          <div class="stack">
+            <div class="card stack">
+              <h3 class="section-title">Practice &amp; Study</h3>
+
+              <div class="setting-row">
+                <div>
+                  <label for="setting-daily-cap" class="setting-title">New Lemmas / Day</label>
+                  <div class="muted-xs">Default 10 new lemmas per day (3:00 AM local rollover)</div>
+                </div>
+                <input id="setting-daily-cap" class="num-input" type="number" min="0" max="50" step="1" value="10" inputmode="numeric" />
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="stack" style="gap:6px;">
+                <div>
+                  <div class="setting-title">Cue Mode</div>
+                  <div class="muted-xs">Mutually exclusive cues: never show opening letters and Russian translation together before submit.</div>
+                </div>
+                <div id="setting-cue-mode-group" class="seg-group-2" role="group" aria-label="Cue Mode">
+                  <button type="button" class="seg-btn active" data-cue-mode="det_fade" aria-pressed="true">DET Prefix Fade</button>
+                  <button type="button" class="seg-btn" data-cue-mode="ru_context" aria-pressed="false">Russian Context (No Letters)</button>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">Clean Retype Gate</div>
+                  <div class="muted-xs">Require one exact retype after any wrong typed answer</div>
+                </div>
+                <button id="setting-retype-gate" type="button" class="switch on" role="switch" aria-checked="true" aria-label="Toggle Clean Retype Gate">
+                  <span class="switch-knob"></span>
+                </button>
+              </div>
+
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">Walk / Tap-to-Reveal Mode</div>
+                  <div class="muted-xs">Hide typing input for hands-free review sessions</div>
+                </div>
+                <button id="setting-walk-mode" type="button" class="switch" role="switch" aria-checked="false" aria-label="Toggle Walk Mode">
+                  <span class="switch-knob"></span>
+                </button>
+              </div>
+
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">Fast-Answer Auto-Prompt</div>
+                  <div class="muted-xs">Highlight Already Know (K) after fast first-try typed answers</div>
+                </div>
+                <button id="setting-fast-retire" type="button" class="switch on" role="switch" aria-checked="true" aria-label="Toggle Fast-Answer Auto-Prompt">
+                  <span class="switch-knob"></span>
+                </button>
+              </div>
+
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">Sound effects (chimes)</div>
+                  <div class="muted-xs">Subtle chime on correct answers</div>
+                </div>
+                <button id="setting-sound-effects" type="button" class="switch on" role="switch" aria-checked="true" aria-label="Toggle Sound Effects">
+                  <span class="switch-knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="card stack">
+              <details id="retired-words-details">
+                <summary id="retired-words-summary" class="retired-summary">Retired Words (0)</summary>
+                <div id="retired-words-list" class="retired-words-list"></div>
+              </details>
+            </div>
+
+            <div class="card stack">
+              <h3 class="section-title">en-US Audio &amp; Voices</h3>
+              <div class="setting-row">
+                <div>
+                  <label for="setting-speech-rate" class="setting-title">Playback Speed</label>
+                  <div class="muted-xs">Used for bundled clips and Web Speech playback</div>
+                </div>
+                <select id="setting-speech-rate" class="select-input">
+                  <option value="0.8">0.8x</option>
+                  <option value="0.9">0.9x</option>
+                  <option value="1">1.0x</option>
+                  <option value="1.1">1.1x</option>
+                </select>
+              </div>
+              <div class="stack" style="gap:6px;">
+                <label for="setting-voice-select" class="setting-title">English Voice (en-US)</label>
+                <div class="voice-controls">
+                  <select id="setting-voice-select" class="select-input select-wide"></select>
+                  <button id="btn-test-voice" type="button" class="btn btn-neutral btn-sm">Test</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card stack">
+              <h3 class="section-title">Backup &amp; Cross-Device Sync</h3>
+              <div class="muted-xs">Zero backend required. Move progress cleanly between desktop and phone browsers.</div>
+              <div class="row-between" style="gap:8px;">
+                <button id="btn-export-backup" type="button" class="btn btn-primary-soft" style="flex:1;">Export JSON</button>
+                <button id="btn-import-backup" type="button" class="btn btn-emerald-soft" style="flex:1;">Import JSON</button>
+              </div>
+              <button id="btn-open-sync-modal" type="button" class="btn btn-primary btn-sm">Copy / Paste Sync Code</button>
+              <input id="input-import-backup" type="file" accept=".json,application/json" class="hidden" />
+              <div class="divider"></div>
+              <div class="muted-xs">Stored strictly under localStorage key <code>det_cloze_v1</code>.</div>
+              <button id="btn-reset-progress" type="button" class="btn btn-rose-soft btn-sm">Reset Local Progress</button>
+            </div>
+
+            <div class="settings-version-footer">DET Cloze · 700 Lemmas · 2,100 Contexts</div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- ==================== BOTTOM SHEET: SESSION OPTIONS ==================== -->
+    <div id="sheet-session-options" class="bottom-sheet-backdrop" role="dialog" aria-modal="true" aria-label="Session options" aria-hidden="true">
+      <div class="bottom-sheet session-options-sheet">
+        <div class="sheet-handle"></div>
+        <div class="row-between">
+          <div style="font-size:16px; font-weight:700;">Session options</div>
+          <button id="btn-session-options-done" type="button" class="home-text-link" style="font-size:15px;">Done</button>
+        </div>
+        <div class="divider"></div>
+        <div class="stack" style="gap:6px;">
+          <div class="setting-title">Cue Mode</div>
+          <div id="sheet-cue-mode-group" class="seg-group-2" role="group" aria-label="Cue Mode">
+            <button type="button" class="seg-btn active" data-cue-mode="det_fade" aria-pressed="true">DET Prefix Fade</button>
+            <button type="button" class="seg-btn" data-cue-mode="ru_context" aria-pressed="false">Russian Context (No Letters)</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <div>
+            <div class="setting-title">Walk Mode</div>
+            <div class="muted-xs">No typing · tap to reveal</div>
+          </div>
+          <button id="sheet-toggle-walk" type="button" class="switch" role="switch" aria-checked="false" aria-label="Toggle Walk Mode">
+            <span class="switch-knob"></span>
+          </button>
+        </div>
+        <div class="setting-row">
+          <div>
+            <div class="setting-title">Clean Retype Gate</div>
+            <div class="muted-xs">Retype exact word after a miss</div>
+          </div>
+          <button id="sheet-toggle-retype" type="button" class="switch on" role="switch" aria-checked="true" aria-label="Toggle Clean Retype Gate">
+            <span class="switch-knob"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== BOTTOM SHEET: SESSION MENU ==================== -->
+    <div id="sheet-session-menu" class="bottom-sheet-backdrop hidden" role="dialog" aria-modal="true" aria-label="Session Menu">
+      <div class="bottom-sheet">
+        <div class="sheet-handle"></div>
+        <div style="font-size:15px; font-weight:700; margin-bottom:2px;">Session Menu</div>
+        <button id="btn-menu-toggle-cue-mode" type="button" class="sheet-btn"><span>Cue Mode</span><span id="menu-cue-mode-val" class="badge badge-primary">DET Fade</span></button>
+        <button id="btn-menu-toggle-walk" type="button" class="sheet-btn"><span>Walk Mode</span><span id="menu-walk-val" class="badge">OFF</span></button>
+        <button id="btn-menu-analytics" type="button" class="sheet-btn"><span>View Analytics</span><span>Stats</span></button>
+        <button id="btn-menu-settings" type="button" class="sheet-btn"><span>Settings &amp; Sync</span><span>Open</span></button>
+        <button id="btn-menu-home" type="button" class="sheet-btn danger"><span>Exit to Home</span><span>Save</span></button>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: SYNC CODE ==================== -->
+    <div id="modal-sync" class="modal-center hidden" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+      <div class="modal-box">
+        <header class="top-bar" style="min-height:48px;">
+          <div id="sync-modal-title" style="font-size:15px; font-weight:700; padding-left:6px;">Sync Code</div>
+          <button id="btn-close-sync-modal" type="button" class="btn btn-ghost btn-tap48" aria-label="Close sync modal" style="font-size:20px;">×</button>
+        </header>
+        <div class="scroll-pane" style="padding:16px;">
+          <div class="stack" style="gap:10px;">
+            <label for="sync-code-export" class="setting-title">Your Sync Code</label>
+            <textarea id="sync-code-export" class="sync-textarea" rows="3" readonly autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+            <button id="btn-copy-sync-code" type="button" class="btn btn-neutral btn-sm">Copy Code</button>
+            <div class="divider"></div>
+            <label for="sync-code-import" class="setting-title">Paste Sync Code From Another Device</label>
+            <textarea id="sync-code-import" class="sync-textarea" rows="3" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="DET1Z:... or DET1U:..."></textarea>
+            <button id="btn-apply-sync-code" type="button" class="btn btn-primary btn-sm">Import Code</button>
+            <div id="sync-modal-status" class="sync-status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/main.js?v=465606e9"></script>
+</body>
+</html>
